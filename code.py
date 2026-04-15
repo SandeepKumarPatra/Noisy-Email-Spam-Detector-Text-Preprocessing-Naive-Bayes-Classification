@@ -9,7 +9,6 @@ import seaborn as sns
 
 # ---- LOAD DATASET ----
 
-# ⚠️ Make sure this path is correct
 df = pd.read_csv("noisy_email_spam_dataset - noisy_email_spam_dataset.csv")  
 
 
